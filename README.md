@@ -1,8 +1,6 @@
 <div align="center">
 
-# Security Labs
-
-### Ciberseguridad ofensiva en entornos aislados
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=100&section=header&text=SECURITY%20LABS&fontSize=32&fontColor=60A5FA&desc=Ciberseguridad%20ofensiva%20en%20entornos%20aislados&descAlignY=56&descColor=E2E8F0" width="100%" alt="Security Labs" />
 
 Writeups, notas y scripts desarrollados durante prácticas de pentesting,
 enumeración y explotación controlada.
@@ -52,6 +50,12 @@ security-labs/
 ```
 
 ## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,bash,python,docker,git" alt="Stack de laboratorio" />
+
+</div>
 
 ![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=60A5FA)
 ![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=60A5FA)
