@@ -1,11 +1,11 @@
 # Writeup — <Nombre de la máquina>
 
-**Plataforma:** DockerLabs / HTB / TryHackMe  
-**Dificultad:** Fácil / Media / Difícil  
-**Fecha:** YYYY-MM-DD  
-**IP:** `10.x.x.x`
-
----
+| Campo | Valor |
+|---|---|
+| Plataforma | DockerLabs / HTB / TryHackMe |
+| Dificultad | Fácil / Media / Difícil |
+| Fecha | YYYY-MM-DD |
+| Objetivo | `10.x.x.x` |
 
 ## 1. Reconocimiento
 
@@ -14,14 +14,14 @@ nmap -sC -sV -oN nmap/initial <IP>
 ```
 
 Hallazgos:
-- Puerto XX → servicio/versión.
-- Puerto YY → servicio/versión.
 
----
+| Puerto | Servicio | Versión | Observación |
+|---|---|---|---|
+|  |  |  |  |
 
 ## 2. Enumeración
 
-Comandos / herramientas usadas:
+Comandos y herramientas utilizadas:
 
 ```bash
 # Ejemplo
@@ -29,37 +29,37 @@ curl -i http://<IP>/
 ```
 
 Observaciones relevantes:
--
 
----
+- 
 
 ## 3. Explotación
 
-Vulnerabilidad: `CVE-XXXX-XXXX` / `OWASP: A0X:2021 ...`
+| Campo | Detalle |
+|---|---|
+| Vulnerabilidad | `CVE-XXXX-XXXX` / `OWASP A0X:2021 ...` |
+| Vector |  |
+| Impacto |  |
 
 Pasos:
-1.
-2.
-3.
 
-Credenciales usadas (solo del lab):
+1. 
+2. 
+3. 
+
+Credenciales del laboratorio:
 
 ```text
 usuario: ...
 password: ...
 ```
 
----
-
 ## 4. Escalada de privilegios
 
-Vector: `sudo -l` / SUID / cron / kernel / credenciales.
-
-```bash
-# Comando clave
-```
-
----
+| Campo | Detalle |
+|---|---|
+| Vector | `sudo -l` / SUID / cron / kernel / credenciales |
+| Comando clave |  |
+| Resultado |  |
 
 ## 5. Lecciones aprendidas
 
@@ -67,9 +67,7 @@ Vector: `sudo -l` / SUID / cron / kernel / credenciales.
 - 
 - 
 
----
-
-## 6. Remediación (defensa)
+## 6. Remediación
 
 - 
 - 
