@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=80&section=header&text=SECURITY%20LABS&fontSize=28&fontColor=60A5FA&textAlignY=50" width="100%" alt="Security Labs" />
+<img src="https://cdn.jsdelivr.net/gh/nestorinigo/security-labs@master/assets/header.svg" width="100%" alt="Security Labs" />
 
 Writeups, notas y scripts desarrollados durante prácticas de pentesting,
 enumeración y explotación controlada.
