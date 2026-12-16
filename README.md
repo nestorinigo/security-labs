@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F172A&height=100&section=header&text=SECURITY%20LABS&fontSize=32&fontColor=60A5FA&desc=Ciberseguridad%20ofensiva%20en%20entornos%20aislados&descAlignY=56&descColor=E2E8F0" width="100%" alt="Security Labs" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=80&section=header&text=SECURITY%20LABS&fontSize=28&fontColor=60A5FA&textAlignY=50" width="100%" alt="Security Labs" />
 
 Writeups, notas y scripts desarrollados durante prácticas de pentesting,
 enumeración y explotación controlada.
