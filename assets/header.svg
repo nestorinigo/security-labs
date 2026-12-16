@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Security Labs">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#162033"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#60A5FA" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="120" rx="10" fill="url(#bg)"/>
+  <rect width="1000" height="120" rx="10" fill="url(#grid)"/>
+  <rect x="1" y="1" width="998" height="118" rx="9" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+
+  <text x="40" y="38" fill="#64748B" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13">
+    <tspan fill="#3B82F6">$</tspan>
+    <tspan dx="6" fill="#94A3B8">cd ~/security-labs</tspan>
+  </text>
+
+  <text x="40" y="76" fill="#60A5FA" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="34" font-weight="700" letter-spacing="2">
+    SECURITY LABS
+  </text>
+
+  <text x="40" y="102" fill="#CBD5E1" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14">
+    Ciberseguridad ofensiva en entornos aislados
+  </text>
+</svg>
